@@ -2,7 +2,6 @@
 layout: page
 permalink: /research/
 title: research
-description: Work in wearable sensing, biomedical imaging, and physiological signal analysis.
 nav: true
 nav_order: 1
 ---
