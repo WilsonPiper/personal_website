@@ -16,6 +16,6 @@ nav_order: 3
 
 ## Conference abstracts
 
-**[C1]** **Xu, H.**, Zhou, Y., Ma, Y., Wu, D., Zhao, Z., & Alzheimer’s Disease Neuroimaging Initiative. “White Matter Hyperintensity and its Neurochemical Fingerprints Across the Alzheimer Disease Clinical Spectrum.” Accepted by the Organization for Human Brain Mapping 2026 Annual Conference.
+**[C1]** **Xu, H.**, Zhou, Y., Ma, Y., Wu, D., Zhao, Z., & Alzheimer’s Disease Neuroimaging Initiative. “White Matter Hyperintensity and its Neurochemical Fingerprints Across the Alzheimer Disease Clinical Spectrum.” Accepted by the Organization for Human Brain Mapping 2026 Annual Conference, France, June 2026.
 
 **[C2]** Liu, C., Perkins, P. L., Orsini, A. A., **Xu, H.**, Cho, S.-M., & Thakor, N. V. “PEDOT: PSS Functionalized E-Textile Sensors Enabling Stable in-Ear EEG Monitoring.” *ECS Meeting Abstracts*, 2025. [Abstract](https://iopscience.iop.org/article/10.1149/MA2025-02653526mtgabs/meta)
